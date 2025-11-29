@@ -1,0 +1,15 @@
+{
+  "name": "nlp-95f1131c-84c5-46e2-b53e-d839bead6d21",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}
